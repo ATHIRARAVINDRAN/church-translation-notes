@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://athiraravindran.github.io/church-translation-notes/sitemap.xml
